@@ -6,7 +6,7 @@
 ![SHAP](https://img.shields.io/badge/Explainability-SHAP-purple)
 
 ## Why I Built This
-I trained as a veterinarian, and I take AMR in *E. coli* seriously. It connects livestock production, companion animal medicine and human healthcare, so a resistance problem on a farm doesn't stay on the farm. In practice, clinicians often have to start treatment before culture-and-sensitivity results come back. If we can anticipate resistance earlier, we can reduce treatment failure and avoid reaching for broad-spectrum antibiotics when we don't need to.
+I trained as a veterinarian, and I take Antimicrobial Resistance seriously. It connects livestock production, companion animal medicine, and human healthcare, so a resistance problem on a farm doesn't stay on the farm. In practice, clinicians often have to start treatment before culture and sensitivity results come back. If we can anticipate resistance earlier, we can reduce treatment failure and avoid reaching for broad-spectrum antibiotics when we don't need to.
 
 So I built a machine learning pipeline on real *E.coli* surveillance records from the **BV-BRC (PATRIC)** database. It predicts whether an isolate is `Resistant` or `Susceptible` to a given antibiotic, and it uses **SHAP (SHapley Additive exPlanations)** to show me *why* the model predicts what it does. I was especially careful to prevent data leakage, because it's easy to get impressive numbers that mean nothing.
 
